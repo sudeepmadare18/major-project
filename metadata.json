@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Digit Recognizer",
+  "description": "A handwriting recognition app powered by Gemini 2.5 Flash. Draw a digit and let AI identify it.",
+  "requestFramePermissions": []
+}
